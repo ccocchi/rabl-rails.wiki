@@ -14,7 +14,7 @@ RablRails.render(nil, template, :view_path => 'app/views', :format => :json, :lo
 
 But locals are really useful when you're using instance variables in your templates. For instance, if you have the following template
 
-```
+```ruby
 object :@post
 node(:read) { |p| p.read_by?(@user) }
 ```
@@ -23,4 +23,4 @@ you can set the `@user` instance variable in the locals options:
 
 ```ruby
 RablRails.render(post, template, :locals => { :user => user })
-```   
+```
