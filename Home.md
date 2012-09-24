@@ -1,5 +1,5 @@
 If you haven't read the [README](https://github.com/ccocchi/rabl-rails/blob/master/README.md) yet, you probably want to do that first. Then come back here for further details.
 
 ## Features
-* Caching
+* [Caching](https://github.com/ccocchi/rabl-rails/wiki/Caching)
 * Using custom responder
