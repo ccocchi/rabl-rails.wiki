@@ -3,3 +3,4 @@ If you haven't read the [README](https://github.com/ccocchi/rabl-rails/blob/mast
 ## Features
 * [Caching](https://github.com/ccocchi/rabl-rails/wiki/Caching)
 * [Using custom responder](https://github.com/ccocchi/rabl-rails/wiki/Using-custom-responder)
+* [Render objects directly](https://github.com/ccocchi/rabl-rails/wiki/Render-object-directly)
