@@ -15,3 +15,5 @@ attributes :title, :body
 By default, is no cache_key is specified, the `#cache_key` method will be called on the rendered object.
 
 If nothing has been cached previously, it will render the template normally and cache the result. The next time it will hit the cache, response will be directly returned from the cache (thus being very quick).
+
+If a partial template with a `cache` directive is included via `extends`, it will be ignored, only the full response can be cached.
