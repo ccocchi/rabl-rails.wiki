@@ -24,3 +24,9 @@ you can set the `@user` instance variable in the locals options:
 ```ruby
 RablRails.render(post, template, :locals => { :user => user })
 ```
+
+If you need to include view helpers or custom helpers, you'll need to include them in the rendering context
+
+```ruby
+RablRails::Renderer::Context.send(:include, Rails.application.routes.url_helpers)
+```
